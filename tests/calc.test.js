@@ -27,3 +27,7 @@ test("20 out of 40: attend the next 40", () => {
 });
 
 // ---- Add your new tests below this line ----
+
+test("exactly 75% is eligible", () => {
+  expect(isEligible(75)).toBe(true);
+});

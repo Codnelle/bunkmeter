@@ -14,7 +14,7 @@ function attendancePercent(attended, total) {
 // Are you allowed to sit the exam?
 // Example: 80 -> true, 50 -> false
 function isEligible(percent) {
-  return percent > MIN_PERCENT;
+  return percent >= MIN_PERCENT;
 }
 
 // Turn a number into text for the page.
